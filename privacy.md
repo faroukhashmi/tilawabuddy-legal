@@ -3,12 +3,12 @@ title: Privacy Policy
 permalink: /privacy/
 ---
 
-# QuranBuddy Privacy Policy
+# Tilawa Buddy Privacy Policy
 
 _Last updated: December 11, 2026_
 
-QuranBuddy ("we", "the app") is published by QuranBuddy, United States.
-Contact: [CONTACT EMAIL].
+Tilawa Buddy ("we", "the app") is published by Tilawa Buddy, United States.
+Contact: tilawabuddy@gmail.com.
 
 ## What we collect and why
 
@@ -21,7 +21,7 @@ is done.
 **Account information (optional).** If you create an account, we store your
 email address (or the private relay address Apple gives us) and your learning
 progress (streak, lessons completed, recitation scores, bookmarks) so you can
-use them on more than one device. You can use QuranBuddy without an account.
+use them on more than one device. You can use Tilawa Buddy without an account.
 
 **A random install ID.** If you don't sign in, the app creates a random ID on
 your phone so the free daily practice limit works. It is not linked to your name.
@@ -64,11 +64,11 @@ Quran.com / QuranicAudio (recitation audio streamed to your device).
 - Delete your account and all saved progress at any time: **Me → Delete my account**.
 - Change your ad choices at any time in your phone's settings (iPhone: Settings → Privacy → Tracking; Android: Settings → Google → Ads), or remove ads with Premium.
 - Stop the microphone at any time; the app only listens while the microphone button is red.
-- Contact us at [CONTACT EMAIL] for a copy of your data or any question.
+- Contact us at tilawabuddy@gmail.com for a copy of your data or any question.
 
 ## Children
 
-QuranBuddy is suitable for all ages, but accounts are intended for users aged
+Tilawa Buddy is suitable for all ages, but accounts are intended for users aged
 13 and over. Younger children should use the app with a parent.
 
 ## Changes

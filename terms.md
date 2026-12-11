@@ -3,14 +3,14 @@ title: Terms of Use
 permalink: /terms/
 ---
 
-# QuranBuddy Terms of Use
+# Tilawa Buddy Terms of Use
 
 _Last updated: December 11, 2026_
 
-By using QuranBuddy you agree to these terms. The app is provided by
-QuranBuddy, United States. Contact: [CONTACT EMAIL].
+By using Tilawa Buddy you agree to these terms. The app is provided by
+Tilawa Buddy, United States. Contact: tilawabuddy@gmail.com.
 
-1. **Learning aid.** QuranBuddy helps you learn to read and recite the Quran.
+1. **Learning aid.** Tilawa Buddy helps you learn to read and recite the Quran.
    The AI teacher checks that words are recited correctly, but it can make
    mistakes and is not a replacement for a qualified teacher.
 
