@@ -1,3 +1,17 @@
 title: Tilawa Buddy
-description: Learn to read and recite the Quran
+description: Learn to read and recite the Quran, with an AI teacher that checks your words.
+url: https://faroukhashmi.github.io
+baseurl: /tilawabuddy-legal
 theme: jekyll-theme-primer
+twitter:
+  card: summary_large_image
+# The picture shown when a link is shared (made from scripts/og-image.html in the app repo).
+defaults:
+  - scope:
+      path: ""
+    values:
+      image:
+        path: /og-image.png
+        width: 1200
+        height: 630
+        alt: "Tilawa Buddy: learn to read and recite the Quran"
