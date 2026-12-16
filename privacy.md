@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # Tilawa Buddy Privacy Policy
 
-_Last updated: December 14, 2026_
+_Last updated: December 16, 2026_
 
 This policy explains what information the Tilawa Buddy app uses, why, and what
 you can do about it. Tilawa Buddy ("we", "us") is based in the United States and
@@ -20,6 +20,8 @@ is responsible for your information. Contact: tilawabuddy@gmail.com.
 - We do not sell your information. We do not use it for targeted advertising.
 - Ads in the free version are not personalised, and never appear while you read,
   recite or learn.
+- Prayer times are calculated on your phone. To find masjids near you, a
+  location rounded to about 1 km is sent to our server; it is not stored.
 - Under-13s cannot use the AI teacher, accounts or purchases, and see no ads.
 - You can delete your account and its data in the app at any time.
 
@@ -60,12 +62,32 @@ to the family and the name each member types in; the other members can see that
 name. For gifts we store the code, the purchase ID, and the IDs of the account or
 phone that bought it and redeemed it.
 
+**Location and prayer times (only if you choose).** When you tap "Use my
+location" or "Near me", the app reads your phone's location once; it does not
+track you or use location in the background. Prayer times are calculated on your
+phone. The place you choose and the masjids you save stay on your phone. To show
+the area's name, your phone may ask its own map service (Apple or Google). To
+find masjids, the app rounds your location to about 1 km and sends it to our
+server, or sends the town or masjid name you type. Our server does not store or
+log it; it looks up masjids in its own copy of the map and, when that area has
+not been looked up before, asks OpenStreetMap services for the area's masjids.
+Those services see our server, not you.
+
+**Running a masjid's times (optional).** If you ask to manage a masjid, we store
+your account ID, the role you give, the phone number or email address you give us
+to check the request, and any note. Once approved, the times you publish are
+public to everyone using the app; we keep which account last changed them.
+
+**Reports about masjid times.** If you report wrong times, we store your note and
+your account ID or random phone ID, to limit misuse and check with the masjid.
+
 **Age group.** We ask whether you are under 13, 13 to 17, or 18 or older. Your
 answer stays on your phone.
 
 **Technical information.** Like any internet service, our servers and providers
 receive your IP address when the app connects. We do not use it to work out your
-precise location, and we do not collect your location, contacts or photos.
+precise location. We do not collect your contacts or photos, and we collect your
+location only as described under "Location and prayer times".
 
 **Emails you send us.** We keep them as long as needed to help you.
 
@@ -102,6 +124,7 @@ We use these companies to run the app:
 | Apple, Google | Payments, sign-in (if you choose it) and app downloads |
 | Google AdMob | Ads in the free version |
 | Quran Foundation (Quran.com) | Recitation audio. Your phone downloads it directly, so they receive your IP address and which recitation was requested |
+| OpenStreetMap services (Nominatim, run by the OpenStreetMap Foundation, and public Overpass servers) | Finding masjids and towns. Our server sends them a map area or the town name typed in, never your IP address or ID |
 
 Letter sounds and stories read aloud use the voice built into your phone, which
 is run by Apple, Google or your phone's maker under its own privacy terms.
@@ -116,6 +139,10 @@ it for targeted advertising.** We have not done so in the past 12 months.
 - Recitation audio: deleted right after each check.
 - AI teacher time: 30 days.
 - Account, progress and family data: until you delete them or your account.
+- Masjid requests: until they are decided and while your account exists; the
+  contact details are deleted with your account.
+- Reports about masjid times: until we have dealt with them, and no longer than
+  12 months.
 - Gift codes: kept so that unused gifts keep working and used codes cannot be used
   twice. If you delete your account we remove your ID from them.
 - Server backups: deleted data can remain in daily backups for about 14 more days.
@@ -124,7 +151,9 @@ it for targeted advertising.** We have not done so in the past 12 months.
 ## Deleting your data and other choices
 
 - **Delete your account:** Me → Delete my account. This deletes your account, saved
-  progress, family data, AI teacher records and our RevenueCat record. It does
+  progress, family data, AI teacher records, masjid requests, masjid management
+rights, reports you sent, and our RevenueCat record. Times you published for a
+masjid stay, without your account attached. It does
   **not** cancel a subscription; cancel that in your App Store or Google Play
   account. If you cannot open the app, email us from your account's address.
 - **Progress on your phone:** removed when you delete the app. Your phone's own
@@ -132,7 +161,10 @@ it for targeted advertising.** We have not done so in the past 12 months.
 - **Turn off the AI teacher:** Me → How the AI teacher works. You can also turn off
   the microphone in your phone's settings.
 - **Notifications:** turn them on or off in the app or your phone's settings. They
-  are scheduled on your phone; we do not use a notification server.
+  are scheduled on your phone; we do not use a notification server. This includes
+  adhan notifications.
+- **Location:** you can turn it off in your phone's settings and search for your
+  town instead.
 
 ## Your rights
 
@@ -152,8 +184,9 @@ limit and for answering you. You can complain to your local data protection
 authority.
 
 **California and other US states.** The categories we collect are identifiers,
-purchase information, audio, app activity, and sensitive information that may
-reveal religion. The sources, purposes and recipients are described above. We use
+purchase information, audio, app activity, approximate location (only when you
+search for masjids), contact details for masjid managers, and sensitive
+information that may reveal religion. The sources, purposes and recipients are described above. We use
 sensitive information only to provide the service.
 
 ## Where information is processed
@@ -166,7 +199,8 @@ European Commission's standard contractual clauses in our providers' terms.
 
 The AI teacher, accounts, family sharing, gifts and purchases are for people aged
 13 and over. When someone says they are under 13, the app turns those features and
-ads off and does not send us their recitation, progress or any ID. Reading,
+ads off and does not send us their recitation, progress, location or any ID.
+Finding masjids is off too; prayer times are calculated on the phone. Reading,
 listening, memorising without the microphone, and the Arabic course still work;
 audio comes from Quran Foundation as described above.
 
